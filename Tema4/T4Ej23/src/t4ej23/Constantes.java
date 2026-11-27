@@ -9,7 +9,7 @@ package t4ej23;
  * @author alumno
  */
 public class Constantes {
-    public static final double VELOCIDADLUZ = 299792458;
-    public static final double CONSTANTEUNIVERSALGRAVITACION = 9.81;
-    public static final double CONSTANTEPLANK = 6.62607015;
+    public static final double VELOCIDAD_LUZ = 299792458;
+    public static final double CONSTANTE_UNIVERSAL_GRAVITACION = 9.81;
+    public static final double CONSTANTE_PLANK = 6.62607015;
 }

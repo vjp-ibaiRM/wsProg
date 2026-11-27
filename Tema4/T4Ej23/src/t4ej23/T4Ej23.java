@@ -15,9 +15,9 @@ public class T4Ej23 {
      */
     public static void main(String[] args) {
         // TODO code application logic here
-        System.out.println("Velocidad luz: "+Constantes.VELOCIDADLUZ);
-        System.out.println("Constante gravitacion: "+Constantes.CONSTANTEUNIVERSALGRAVITACION);
-        System.out.println("Constante Plank: "+Constantes.CONSTANTEPLANK);
+        System.out.println("Velocidad luz: "+Constantes.VELOCIDAD_LUZ);
+        System.out.println("Constante gravitacion: "+Constantes.CONSTANTE_UNIVERSAL_GRAVITACION);
+        System.out.println("Constante Plank: "+Constantes.CONSTANTE_PLANK);
     }
     
 }

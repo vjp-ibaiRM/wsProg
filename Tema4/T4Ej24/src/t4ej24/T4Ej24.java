@@ -35,9 +35,9 @@ public class T4Ej24 {
     }
     public static void mayorDeEdad(int edad, String nombre) {
         if(edad>=18){
-            System.out.println(nombre + " es mayor de edad.");
+            System.out.println(nombre+" es mayor de edad.");
         }else{
-            System.out.println(nombre + " no es mayor de edad.");
+            System.out.println(nombre+" no es mayor de edad.");
         }
     }
 }

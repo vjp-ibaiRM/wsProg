@@ -11,10 +11,11 @@ package t05ej18;
 public class Numero {
     //Atributos
     private int numero;
-    //Constructores
+    //Constructor por defecto
     public Numero(){
         this.numero=0;
     }
+    //constructor parametrizado
     public Numero(int numero){
         this.numero=numero;
     }
@@ -27,5 +28,8 @@ public class Numero {
     }
     //Metodos
     //toString y mostrar
-    
+    @Override
+    public String toString() {
+        return "Numero="+numero;
+    }
 }

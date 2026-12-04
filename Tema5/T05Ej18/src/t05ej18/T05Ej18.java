@@ -59,7 +59,7 @@ public class T05Ej18 {
                 case 5:
                     break;
                 default:
-                    throw new AssertionError();
+                    System.out.println("Opcion no valida.");
             }
         } while (opcion!=5);
     }
